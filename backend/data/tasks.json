@@ -1,0 +1,16 @@
+[
+  {
+    "title": "Setup repo",
+    "description": "Initialize repository and basic CI",
+    "projectTitle": "Project Alpha",
+    "assigneeEmail": "admin@example.com",
+    "status": "done"
+  },
+  {
+    "title": "Design schema",
+    "description": "Create initial database schema",
+    "projectTitle": "Project Alpha",
+    "assigneeEmail": "user@example.com",
+    "status": "todo"
+  }
+]

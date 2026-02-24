@@ -1,0 +1,14 @@
+[
+  {
+    "title": "Project Alpha",
+    "description": "Initial project for onboarding",
+    "ownerEmail": "admin@example.com",
+    "status": "active"
+  },
+  {
+    "title": "Project Beta",
+    "description": "Second project example",
+    "ownerEmail": "user@example.com",
+    "status": "planning"
+  }
+]
